@@ -1,0 +1,37 @@
+<circuit version="1.1.0-SR2" rev="260312" stepSize="1000000" stepsPS="1000000" NLsteps="100000" reaStep="1000000" animate="0" >
+
+<item itemtype="MCU" CircId="mega32-1" mainComp="false" Show_id="true" Show_Val="false" Pos="-24,-72" rotation="0" hflip="1" vflip="1" label="mega32-1" idLabPos="0,-20" labelrot="0" valLabPos="-16,20" valLabRot="0" Frequency="16 MHz" Program="Ex01/default/Ex01.hex" Auto_Load="true" saveEepr="true" Logic_Symbol="false" Wdt_enabled="false" MainMcu="true" SerialMon="-1" />
+
+<item itemtype="LedBar" CircId="LedBar-2" mainComp="false" Show_id="false" Show_Val="false" Pos="-116,-8" rotation="0" hflip="-1" vflip="1" label="LedBar-2" idLabPos="-16,-44" labelrot="0" valLabPos="-16,-56" valLabRot="0" Color="Yellow" Size="4 _Leds" Grounded="true" Threshold="2.4 V" MaxCurrent="30 mA" Resistance="0.6 Ω" />
+
+<item itemtype="ResistorDip" CircId="ResistorDip-3" mainComp="false" ShowProp="Resistance" Show_id="false" Show_Val="true" Pos="-68,-8" rotation="0" hflip="1" vflip="1" label="ResistorDip-3" idLabPos="-24,-40" labelrot="0" valLabPos="4,-26" valLabRot="90" Resistance="330 Ω" Size="4" PullUp="false" PuVolt="5 V" />
+
+<item itemtype="Rail" CircId="Rail-5" mainComp="false" ShowProp="Voltage" Show_id="false" Show_Val="true" Pos="-48,28" rotation="90" hflip="1" vflip="-1" label="Rail-5" idLabPos="-5,-10" labelrot="-90" valLabPos="-12.6864,4.97038" valLabRot="-90" Voltage="5 V" />
+
+<item itemtype="Oscope" CircId="Oscope-6" mainComp="false" Show_id="false" Show_Val="false" Pos="140,-16" rotation="0" hflip="1" vflip="1" label="Oscope-6" idLabPos="-90,-100" labelrot="0" valLabPos="-16,20" valLabRot="0" Basic_X="135 _px" Basic_Y="135 _px" BufferSize="600000" connectGnd="true" InputImped="10 MΩ" TimDiv="100251375000" TimPos="0,0,0,0," VolDiv="0.240421,1,1,1," Tunnels=",,,," Trigger="0" Filter="0.1 V" AutoSC="0" Tracks="1" HideCh="false,false,false,false," VolPos="-1.2021,0,0,0," />
+
+<item itemtype="Node" CircId="Node-7" mainComp="false" Pos="-92,-24" />
+
+<item itemtype="Connector" uid="Connector-1" startpinid="mega32-1-PORTB7" endpinid="ResistorDip-3-resistor3-ePin7" pointList="-32,-8,-52,-8" />
+
+<item itemtype="Connector" uid="Connector-2" startpinid="ResistorDip-3-resistor3-ePin6" endpinid="LedBar-2-led3-pinP" pointList="-84,-8,-100,-8" />
+
+<item itemtype="Connector" uid="Connector-3" startpinid="LedBar-2-led2-pinP" endpinid="ResistorDip-3-resistor2-ePin4" pointList="-100,-16,-84,-16" />
+
+<item itemtype="Connector" uid="Connector-4" startpinid="ResistorDip-3-resistor2-ePin5" endpinid="mega32-1-PORTB6" pointList="-52,-16,-32,-16" />
+
+<item itemtype="Connector" uid="Connector-5" startpinid="mega32-1-PORTB5" endpinid="ResistorDip-3-resistor1-ePin3" pointList="-32,-24,-52,-24" />
+
+<item itemtype="Connector" uid="Connector-7" startpinid="mega32-1-PORTB3" endpinid="ResistorDip-3-resistor0-ePin1" pointList="-32,-40,-52,-40,-52,-32" />
+
+<item itemtype="Connector" uid="Connector-8" startpinid="ResistorDip-3-resistor0-ePin0" endpinid="LedBar-2-led0-pinP" pointList="-84,-32,-100,-32" />
+
+<item itemtype="Connector" uid="Connector-10" startpinid="mega32-1-RST" endpinid="Rail-5-outnod" pointList="-32,0,-48,0,-48,12" />
+
+<item itemtype="Connector" uid="Connector-11" startpinid="Node-7-1" endpinid="Oscope-6-Pin0" pointList="-92,-24,-92,-108,44,-108,44,-64,52,-64" />
+
+<item itemtype="Connector" uid="Connector-12" startpinid="LedBar-2-led1-pinP" endpinid="Node-7-0" pointList="-100,-24,-92,-24" />
+
+<item itemtype="Connector" uid="Connector-13" startpinid="Node-7-2" endpinid="ResistorDip-3-resistor1-ePin2" pointList="-92,-24,-84,-24" />
+
+</circuit>
