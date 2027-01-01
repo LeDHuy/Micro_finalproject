@@ -1,0 +1,15 @@
+# Microchip Studio build outputs
+.vs/
+*.o
+*.d
+*.elf
+*.map
+*.lss
+*.eep
+*.srec
+*.componentinfo.xml
+
+# Proteus workspace and backup files
+*.workspace
+*.pdsbak
+Backup Of*
